@@ -1,7 +1,7 @@
 url: https://voice-backend.hydev.org
-status: down
-code: 502
-responseTime: 220
-lastUpdated: 2026-12-05T02:58:23.074Z
+status: up
+code: 200
+responseTime: 151
+lastUpdated: 2026-12-05T03:35:29.889Z
 startTime: 2026-04-27T06:07:31.861Z
 generator: Upptime <https://github.com/upptime/upptime>
