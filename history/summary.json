@@ -307,7 +307,7 @@
       "2026-08-19": 22,
       "2026-08-21": 17,
       "2026-09-08": 46,
-      "2026-12-05": 231,
+      "2026-12-05": 245,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
@@ -422,11 +422,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/profile-api.hydev.org.ico",
     "slug": "profile-api",
     "status": "down",
-    "uptime": "99.55%",
-    "uptimeDay": "96.43%",
-    "uptimeWeek": "99.49%",
-    "uptimeMonth": "99.88%",
-    "uptimeYear": "99.55%",
+    "uptime": "99.54%",
+    "uptimeDay": "95.43%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.54%",
     "time": 233,
     "timeDay": 161,
     "timeWeek": 205,
@@ -442,7 +442,7 @@
       "2026-07-04": 34,
       "2026-09-17": 40,
       "2026-09-28": 27,
-      "2026-12-05": 51
+      "2026-12-05": 66
     }
   },
   {
@@ -471,11 +471,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/tree.aza.moe.ico",
     "slug": "telegram-channel-tree",
     "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "96.47%",
-    "uptimeWeek": "99.50%",
-    "uptimeMonth": "99.88%",
-    "uptimeYear": "99.90%",
+    "uptime": "99.89%",
+    "uptimeDay": "95.47%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.89%",
     "time": 334,
     "timeDay": 200,
     "timeWeek": 293,
@@ -491,7 +491,7 @@
       "2026-07-04": 33,
       "2026-09-17": 39,
       "2026-09-28": 27,
-      "2026-12-05": 51
+      "2026-12-05": 65
     }
   },
   {
@@ -501,9 +501,9 @@
     "slug": "grafana",
     "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "96.48%",
-    "uptimeWeek": "99.50%",
-    "uptimeMonth": "99.88%",
+    "uptimeDay": "95.49%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "99.90%",
     "time": 408,
     "timeDay": 193,
@@ -519,7 +519,7 @@
       "2026-07-04": 33,
       "2026-09-17": 39,
       "2026-09-28": 27,
-      "2026-12-05": 51
+      "2026-12-05": 65
     }
   },
   {
@@ -529,9 +529,9 @@
     "slug": "influx-db",
     "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "96.50%",
-    "uptimeWeek": "99.50%",
-    "uptimeMonth": "99.88%",
+    "uptimeDay": "95.50%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "99.90%",
     "time": 299,
     "timeDay": 115,
@@ -547,7 +547,7 @@
       "2026-07-04": 33,
       "2026-09-17": 39,
       "2026-09-28": 27,
-      "2026-12-05": 50
+      "2026-12-05": 65
     }
   },
   {
@@ -556,11 +556,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/mc.hydev.org.ico",
     "slug": "minecraft-server",
     "status": "down",
-    "uptime": "99.56%",
-    "uptimeDay": "96.52%",
-    "uptimeWeek": "99.50%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.56%",
+    "uptime": "99.55%",
+    "uptimeDay": "95.52%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.55%",
     "time": 242,
     "timeDay": 133,
     "timeWeek": 209,
@@ -575,7 +575,7 @@
       "2026-07-04": 33,
       "2026-09-17": 39,
       "2026-09-28": 27,
-      "2026-12-05": 50
+      "2026-12-05": 65
     }
   },
   {
@@ -585,9 +585,9 @@
     "slug": "slither-link",
     "status": "down",
     "uptime": "99.92%",
-    "uptimeDay": "96.53%",
-    "uptimeWeek": "99.50%",
-    "uptimeMonth": "99.89%",
+    "uptimeDay": "95.53%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "99.92%",
     "time": 221,
     "timeDay": 134,
@@ -600,7 +600,7 @@
       "2026-07-04": 33,
       "2026-09-17": 39,
       "2026-09-28": 27,
-      "2026-12-05": 50
+      "2026-12-05": 64
     }
   },
   {
@@ -609,11 +609,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/moderator-webhook.hydev.org.ico",
     "slug": "moderator-webhook",
     "status": "down",
-    "uptime": "99.57%",
-    "uptimeDay": "96.55%",
-    "uptimeWeek": "99.51%",
-    "uptimeMonth": "99.89%",
-    "uptimeYear": "99.57%",
+    "uptime": "99.56%",
+    "uptimeDay": "95.55%",
+    "uptimeWeek": "99.36%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "99.56%",
     "time": 222,
     "timeDay": 118,
     "timeWeek": 213,
@@ -626,7 +626,7 @@
       "2026-07-04": 32,
       "2026-09-17": 38,
       "2026-09-28": 26,
-      "2026-12-05": 50
+      "2026-12-05": 64
     }
   },
   {
@@ -654,17 +654,17 @@
     "url": "https://gitea.aza.moe",
     "icon": "https://icons.duckduckgo.com/ip3/gitea.aza.moe.ico",
     "slug": "gitea",
-    "status": "down",
+    "status": "up",
     "uptime": "95.17%",
-    "uptimeDay": "96.91%",
-    "uptimeWeek": "99.56%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "96.00%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "95.17%",
-    "time": 402,
-    "timeDay": 413,
-    "timeWeek": 302,
-    "timeMonth": 343,
-    "timeYear": 402,
+    "time": 401,
+    "timeDay": 266,
+    "timeWeek": 279,
+    "timeMonth": 336,
+    "timeYear": 401,
     "dailyMinutesDown": {
       "2026-05-09": 1020,
       "2026-05-08": 1440,
@@ -682,7 +682,7 @@
       "2026-08-30": 1274,
       "2026-09-17": 34,
       "2026-09-28": 22,
-      "2026-12-05": 45
+      "2026-12-05": 58
     }
   },
   {
@@ -690,23 +690,23 @@
     "url": "https://docuseal.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/docuseal.hydev.org.ico",
     "slug": "docu-seal",
-    "status": "down",
-    "uptime": "99.94%",
-    "uptimeDay": "96.92%",
-    "uptimeWeek": "99.56%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.94%",
-    "time": 244,
-    "timeDay": 122,
-    "timeWeek": 225,
-    "timeMonth": 238,
-    "timeYear": 244,
+    "status": "up",
+    "uptime": "99.93%",
+    "uptimeDay": "96.01%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.93%",
+    "time": 245,
+    "timeDay": 268,
+    "timeWeek": 263,
+    "timeMonth": 248,
+    "timeYear": 245,
     "dailyMinutesDown": {
       "2026-05-11": 73,
       "2026-07-04": 29,
       "2026-09-17": 33,
       "2026-09-28": 21,
-      "2026-12-05": 44
+      "2026-12-05": 57
     }
   },
   {
@@ -714,15 +714,15 @@
     "url": "https://301-bk.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/301-bk.hydev.org.ico",
     "slug": "flowy-backend-csc-301",
-    "status": "down",
+    "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "96.94%",
-    "uptimeWeek": "99.56%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "96.02%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.91%",
     "time": 394,
-    "timeDay": 181,
-    "timeWeek": 364,
+    "timeDay": 266,
+    "timeWeek": 372,
     "timeMonth": 445,
     "timeYear": 394,
     "dailyMinutesDown": {
@@ -731,7 +731,7 @@
       "2026-07-04": 29,
       "2026-09-17": 33,
       "2026-09-28": 21,
-      "2026-12-05": 44
+      "2026-12-05": 57
     }
   },
   {
@@ -739,23 +739,23 @@
     "url": "https://meet.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/meet.hydev.org.ico",
     "slug": "meet-sphere-csc-309",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "96.96%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "96.04%",
+    "uptimeWeek": "99.43%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.94%",
-    "time": 237,
-    "timeDay": 111,
-    "timeWeek": 183,
-    "timeMonth": 232,
-    "timeYear": 237,
+    "time": 238,
+    "timeDay": 263,
+    "timeWeek": 225,
+    "timeMonth": 243,
+    "timeYear": 238,
     "dailyMinutesDown": {
       "2026-04-30": 21,
       "2026-05-11": 73,
       "2026-09-17": 33,
       "2026-09-28": 21,
-      "2026-12-05": 44
+      "2026-12-05": 57
     }
   },
   {
@@ -763,22 +763,22 @@
     "url": "https://cast.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/cast.hydev.org.ico",
     "slug": "owncast",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "96.97%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "99.90%",
+    "uptimeDay": "96.05%",
+    "uptimeWeek": "99.44%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.94%",
     "time": 320,
-    "timeDay": 152,
-    "timeWeek": 337,
-    "timeMonth": 322,
+    "timeDay": 220,
+    "timeWeek": 339,
+    "timeMonth": 323,
     "timeYear": 320,
     "dailyMinutesDown": {
       "2026-04-30": 39,
       "2026-05-11": 73,
       "2026-09-17": 33,
-      "2026-12-05": 44
+      "2026-12-05": 57
     }
   },
   {
@@ -786,22 +786,22 @@
     "url": "https://pcast.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/pcast.hydev.org.ico",
     "slug": "owncast-public",
-    "status": "down",
-    "uptime": "99.60%",
-    "uptimeDay": "96.99%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.60%",
-    "time": 216,
-    "timeDay": 106,
-    "timeWeek": 215,
-    "timeMonth": 240,
-    "timeYear": 216,
+    "status": "up",
+    "uptime": "99.59%",
+    "uptimeDay": "96.07%",
+    "uptimeWeek": "99.44%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.59%",
+    "time": 215,
+    "timeDay": 113,
+    "timeWeek": 205,
+    "timeMonth": 236,
+    "timeYear": 215,
     "dailyMinutesDown": {
       "2026-04-27": 1138,
       "2026-05-11": 72,
       "2026-09-17": 33,
-      "2026-12-05": 43
+      "2026-12-05": 57
     }
   },
   {
@@ -809,23 +809,23 @@
     "url": "https://ow.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/ow.hydev.org.ico",
     "slug": "open-web-ui",
-    "status": "down",
-    "uptime": "99.94%",
-    "uptimeDay": "97.00%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.94%",
+    "status": "up",
+    "uptime": "99.93%",
+    "uptimeDay": "96.08%",
+    "uptimeWeek": "99.44%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.93%",
     "time": 253,
-    "timeDay": 91,
-    "timeWeek": 177,
-    "timeMonth": 235,
+    "timeDay": 144,
+    "timeWeek": 185,
+    "timeMonth": 236,
     "timeYear": 253,
     "dailyMinutesDown": {
       "2026-04-30": 38,
       "2026-05-11": 72,
       "2026-09-17": 32,
       "2026-09-28": 21,
-      "2026-12-05": 43
+      "2026-12-05": 56
     }
   },
   {
@@ -833,22 +833,22 @@
     "url": "https://tavern.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/tavern.hydev.org.ico",
     "slug": "silly-tavern",
-    "status": "down",
-    "uptime": "99.60%",
-    "uptimeDay": "97.02%",
-    "uptimeWeek": "99.57%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.60%",
+    "status": "up",
+    "uptime": "99.59%",
+    "uptimeDay": "96.09%",
+    "uptimeWeek": "99.44%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.59%",
     "time": 235,
-    "timeDay": 117,
-    "timeWeek": 188,
-    "timeMonth": 221,
+    "timeDay": 181,
+    "timeWeek": 202,
+    "timeMonth": 224,
     "timeYear": 235,
     "dailyMinutesDown": {
       "2026-04-27": 1138,
       "2026-05-11": 72,
       "2026-09-17": 32,
-      "2026-12-05": 43
+      "2026-12-05": 56
     }
   },
   {
@@ -856,16 +856,16 @@
     "url": "https://jellyfin.hydev.org/health",
     "icon": "https://icons.duckduckgo.com/ip3/jellyfin.hydev.org.ico",
     "slug": "jellyfin",
-    "status": "down",
+    "status": "up",
     "uptime": "96.29%",
-    "uptimeDay": "97.36%",
-    "uptimeWeek": "99.62%",
-    "uptimeMonth": "99.91%",
+    "uptimeDay": "96.43%",
+    "uptimeWeek": "99.49%",
+    "uptimeMonth": "99.88%",
     "uptimeYear": "96.29%",
     "time": 208,
-    "timeDay": 137,
-    "timeWeek": 153,
-    "timeMonth": 163,
+    "timeDay": 219,
+    "timeWeek": 171,
+    "timeMonth": 167,
     "timeYear": 208,
     "dailyMinutesDown": {
       "2026-05-09": 1021,
@@ -882,7 +882,7 @@
       "2026-07-02": 24,
       "2026-09-17": 30,
       "2026-09-28": 21,
-      "2026-12-05": 38
+      "2026-12-05": 51
     }
   },
   {
@@ -890,17 +890,17 @@
     "url": "https://immich.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/immich.hydev.org.ico",
     "slug": "immich",
-    "status": "down",
-    "uptime": "85.58%",
-    "uptimeDay": "97.51%",
-    "uptimeWeek": "99.64%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "85.58%",
-    "time": 1305,
-    "timeDay": 19704,
-    "timeWeek": 5171,
-    "timeMonth": 1552,
-    "timeYear": 1305,
+    "status": "up",
+    "uptime": "85.57%",
+    "uptimeDay": "96.58%",
+    "uptimeWeek": "99.51%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "85.57%",
+    "time": 1301,
+    "timeDay": 13246,
+    "timeWeek": 4634,
+    "timeMonth": 1514,
+    "timeYear": 1301,
     "dailyMinutesDown": {
       "2026-05-23": 274,
       "2026-05-22": 1440,
@@ -940,7 +940,7 @@
       "2026-08-30": 1274,
       "2026-09-17": 30,
       "2026-09-28": 20,
-      "2026-12-05": 36
+      "2026-12-05": 49
     }
   },
   {
@@ -948,17 +948,17 @@
     "url": "https://archive.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/archive.hydev.org.ico",
     "slug": "web-archive",
-    "status": "down",
-    "uptime": "97.96%",
-    "uptimeDay": "97.66%",
-    "uptimeWeek": "99.67%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "97.96%",
-    "time": 1957,
-    "timeDay": 19876,
-    "timeWeek": 5646,
-    "timeMonth": 2156,
-    "timeYear": 1957,
+    "status": "up",
+    "uptime": "97.95%",
+    "uptimeDay": "96.73%",
+    "uptimeWeek": "99.53%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "97.95%",
+    "time": 1952,
+    "timeDay": 13515,
+    "timeWeek": 5107,
+    "timeMonth": 2113,
+    "timeYear": 1952,
     "dailyMinutesDown": {
       "2026-05-06": 69,
       "2026-05-05": 1440,
@@ -969,7 +969,7 @@
       "2026-05-11": 67,
       "2026-05-27": 239,
       "2026-09-17": 29,
-      "2026-12-05": 34
+      "2026-12-05": 47
     }
   },
   {
@@ -977,20 +977,20 @@
     "url": "https://home.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/home.hydev.org.ico",
     "slug": "home-assistant",
-    "status": "down",
-    "uptime": "99.97%",
-    "uptimeDay": "97.68%",
-    "uptimeWeek": "99.67%",
-    "uptimeMonth": "99.92%",
-    "uptimeYear": "99.97%",
+    "status": "up",
+    "uptime": "99.96%",
+    "uptimeDay": "96.74%",
+    "uptimeWeek": "99.53%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.96%",
     "time": 236,
-    "timeDay": 102,
-    "timeWeek": 217,
-    "timeMonth": 226,
+    "timeDay": 167,
+    "timeWeek": 226,
+    "timeMonth": 228,
     "timeYear": 236,
     "dailyMinutesDown": {
       "2026-05-11": 67,
-      "2026-12-05": 33
+      "2026-12-05": 47
     }
   },
   {
@@ -1033,7 +1033,7 @@
       "2026-04-27": 1138,
       "2026-06-17": 228,
       "2026-06-16": 1293,
-      "2026-12-05": 231,
+      "2026-12-05": 246,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
