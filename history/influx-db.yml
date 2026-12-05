@@ -1,7 +1,7 @@
 url: https://influx.hydev.org
-status: down
-code: 530
-responseTime: 48
-lastUpdated: 2026-12-05T03:00:32.175Z
+status: up
+code: 200
+responseTime: 116
+lastUpdated: 2026-12-05T04:09:39.117Z
 startTime: 2026-04-27T06:07:39.948Z
 generator: Upptime <https://github.com/upptime/upptime>
