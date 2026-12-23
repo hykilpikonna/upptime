@@ -1,7 +1,7 @@
 url: https://cast.hydev.org
-status: up
-code: 200
-responseTime: 447
-lastUpdated: 2026-12-22T23:05:49.923Z
+status: down
+code: 502
+responseTime: 296
+lastUpdated: 2026-12-23T15:03:55.510Z
 startTime: 2026-04-27T06:09:02.783Z
 generator: Upptime <https://github.com/upptime/upptime>
