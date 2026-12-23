@@ -1,7 +1,7 @@
 url: https://grafana.hydev.org
-status: up
-code: 200
-responseTime: 620
-lastUpdated: 2026-12-22T23:05:24.576Z
+status: down
+code: 502
+responseTime: 173
+lastUpdated: 2026-12-23T15:02:08.471Z
 startTime: 2026-04-27T06:07:38.983Z
 generator: Upptime <https://github.com/upptime/upptime>
