@@ -310,7 +310,7 @@
       "2026-08-19": 22,
       "2026-08-21": 17,
       "2026-09-08": 46,
-      "2026-12-23": 904,
+      "2026-12-23": 913,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -520,16 +520,16 @@
     "url": "https://grafana.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/grafana.hydev.org.ico",
     "slug": "grafana",
-    "status": "down",
-    "uptime": "99.91%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.91%",
+    "status": "up",
+    "uptime": "99.90%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.82%",
+    "uptimeYear": "99.90%",
     "time": 412,
-    "timeDay": 397,
-    "timeWeek": 555,
-    "timeMonth": 435,
+    "timeDay": 402,
+    "timeWeek": 539,
+    "timeMonth": 434,
     "timeYear": 412,
     "dailyMinutesDown": {
       "2026-05-11": 79,
@@ -541,7 +541,7 @@
       "2026-09-17": 39,
       "2026-09-28": 27,
       "2026-12-05": 69,
-      "2026-12-23": 2
+      "2026-12-23": 10
     }
   },
   {
@@ -549,16 +549,16 @@
     "url": "https://influx.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/influx.hydev.org.ico",
     "slug": "influx-db",
-    "status": "down",
+    "status": "up",
     "uptime": "99.90%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "99.33%",
+    "uptimeWeek": "99.90%",
+    "uptimeMonth": "99.82%",
     "uptimeYear": "99.90%",
     "time": 293,
-    "timeDay": 216,
-    "timeWeek": 223,
-    "timeMonth": 226,
+    "timeDay": 186,
+    "timeWeek": 212,
+    "timeMonth": 223,
     "timeYear": 293,
     "dailyMinutesDown": {
       "2026-04-30": 41,
@@ -570,7 +570,7 @@
       "2026-09-17": 39,
       "2026-09-28": 27,
       "2026-12-05": 69,
-      "2026-12-23": 2
+      "2026-12-23": 10
     }
   },
   {
@@ -578,16 +578,16 @@
     "url": "https://mc.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/mc.hydev.org.ico",
     "slug": "minecraft-server",
-    "status": "down",
+    "status": "up",
     "uptime": "99.58%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "99.35%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.82%",
     "uptimeYear": "99.58%",
     "time": 241,
-    "timeDay": 309,
-    "timeWeek": 276,
-    "timeMonth": 230,
+    "timeDay": 264,
+    "timeWeek": 265,
+    "timeMonth": 228,
     "timeYear": 241,
     "dailyMinutesDown": {
       "2026-04-27": 1138,
@@ -599,7 +599,7 @@
       "2026-09-17": 39,
       "2026-09-28": 27,
       "2026-12-05": 69,
-      "2026-12-23": 2
+      "2026-12-23": 9
     }
   },
   {
@@ -787,15 +787,15 @@
     "url": "https://cast.hydev.org",
     "icon": "https://icons.duckduckgo.com/ip3/cast.hydev.org.ico",
     "slug": "owncast",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.87%",
+    "uptimeDay": "99.40%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.85%",
     "uptimeYear": "99.94%",
     "time": 325,
-    "timeDay": 372,
-    "timeWeek": 412,
+    "timeDay": 357,
+    "timeWeek": 403,
     "timeMonth": 361,
     "timeYear": 325,
     "dailyMinutesDown": {
@@ -803,7 +803,7 @@
       "2026-05-11": 73,
       "2026-09-17": 33,
       "2026-12-05": 57,
-      "2026-12-23": 1
+      "2026-12-23": 9
     }
   },
   {
@@ -1058,7 +1058,7 @@
       "2026-04-27": 1138,
       "2026-06-17": 228,
       "2026-06-16": 1293,
-      "2026-12-23": 905,
+      "2026-12-23": 914,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
