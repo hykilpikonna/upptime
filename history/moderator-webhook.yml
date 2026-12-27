@@ -1,7 +1,7 @@
 url: https://moderator-webhook.hydev.org
-status: up
-code: 405
-responseTime: 246
-lastUpdated: 2026-12-26T23:05:28.816Z
+status: down
+code: 530
+responseTime: 37
+lastUpdated: 2026-12-27T10:13:55.615Z
 startTime: 2026-04-27T06:08:57.672Z
 generator: Upptime <https://github.com/upptime/upptime>
