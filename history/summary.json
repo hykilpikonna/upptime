@@ -103,17 +103,17 @@
     "url": "https://amaoke.app",
     "icon": "https://icons.duckduckgo.com/ip3/amaoke.app.ico",
     "slug": "amaoke",
-    "status": "up",
-    "uptime": "86.23%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "86.25%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "99.03%",
-    "uptimeYear": "86.23%",
-    "time": 995,
-    "timeDay": 482,
-    "timeWeek": 373,
-    "timeMonth": 402,
-    "timeYear": 995,
+    "uptimeYear": "86.25%",
+    "time": 992,
+    "timeDay": 262,
+    "timeWeek": 332,
+    "timeMonth": 393,
+    "timeYear": 992,
     "dailyMinutesDown": {
       "2026-04-30": 29,
       "2026-05-01": 84,
@@ -167,7 +167,8 @@
       "2026-11-14": 544,
       "2026-12-12": 37,
       "2026-12-14": 17,
-      "2026-12-19": 370
+      "2026-12-19": 370,
+      "2026-12-27": 2
     }
   },
   {
@@ -176,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/voice-backend.hydev.org.ico",
     "slug": "voice-tools-backend",
     "status": "up",
-    "uptime": "92.96%",
+    "uptime": "92.97%",
     "uptimeDay": "98.67%",
     "uptimeWeek": "99.36%",
     "uptimeMonth": "99.77%",
-    "uptimeYear": "92.96%",
+    "uptimeYear": "92.97%",
     "time": 460,
     "timeDay": 225,
     "timeWeek": 599,
@@ -264,11 +265,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/camellia-sd.hydev.org.ico",
     "slug": "camellia-stable-diffusion",
     "status": "down",
-    "uptime": "45.39%",
+    "uptime": "45.35%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "45.39%",
+    "uptimeYear": "45.35%",
     "time": 413,
     "timeDay": 38,
     "timeWeek": 64,
@@ -312,7 +313,7 @@
       "2026-08-19": 22,
       "2026-08-21": 17,
       "2026-09-08": 46,
-      "2026-12-27": 633,
+      "2026-12-27": 986,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -642,11 +643,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/moderator-webhook.hydev.org.ico",
     "slug": "moderator-webhook",
     "status": "up",
-    "uptime": "99.59%",
+    "uptime": "99.60%",
     "uptimeDay": "98.76%",
     "uptimeWeek": "99.82%",
     "uptimeMonth": "99.80%",
-    "uptimeYear": "99.59%",
+    "uptimeYear": "99.60%",
     "time": 223,
     "timeDay": 151,
     "timeWeek": 192,
@@ -689,11 +690,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/gitea.aza.moe.ico",
     "slug": "gitea",
     "status": "up",
-    "uptime": "95.60%",
-    "uptimeDay": "99.09%",
-    "uptimeWeek": "99.87%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "95.60%",
+    "uptime": "95.61%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "95.61%",
     "time": 391,
     "timeDay": 279,
     "timeWeek": 332,
@@ -716,8 +717,7 @@
       "2026-08-30": 1274,
       "2026-09-17": 34,
       "2026-09-28": 22,
-      "2026-12-05": 58,
-      "2026-12-27": 13
+      "2026-12-05": 58
     }
   },
   {
@@ -727,9 +727,9 @@
     "slug": "docu-seal",
     "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.11%",
-    "uptimeWeek": "99.87%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.94%",
     "time": 242,
     "timeDay": 133,
@@ -741,8 +741,7 @@
       "2026-07-04": 29,
       "2026-09-17": 33,
       "2026-09-28": 21,
-      "2026-12-05": 57,
-      "2026-12-27": 13
+      "2026-12-05": 57
     }
   },
   {
@@ -751,11 +750,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/301-bk.hydev.org.ico",
     "slug": "flowy-backend-csc-301",
     "status": "up",
-    "uptime": "99.91%",
-    "uptimeDay": "99.12%",
-    "uptimeWeek": "99.87%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.91%",
+    "uptime": "99.92%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.92%",
     "time": 393,
     "timeDay": 247,
     "timeWeek": 317,
@@ -767,8 +766,7 @@
       "2026-07-04": 29,
       "2026-09-17": 33,
       "2026-09-28": 21,
-      "2026-12-05": 57,
-      "2026-12-27": 13
+      "2026-12-05": 57
     }
   },
   {
@@ -778,9 +776,9 @@
     "slug": "meet-sphere-csc-309",
     "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.13%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.94%",
     "time": 238,
     "timeDay": 128,
@@ -792,8 +790,7 @@
       "2026-05-11": 73,
       "2026-09-17": 33,
       "2026-09-28": 21,
-      "2026-12-05": 57,
-      "2026-12-27": 12
+      "2026-12-05": 57
     }
   },
   {
@@ -803,9 +800,9 @@
     "slug": "owncast",
     "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.15%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.94%",
     "time": 322,
     "timeDay": 177,
@@ -816,8 +813,7 @@
       "2026-04-30": 39,
       "2026-05-11": 73,
       "2026-09-17": 33,
-      "2026-12-05": 57,
-      "2026-12-27": 12
+      "2026-12-05": 57
     }
   },
   {
@@ -827,9 +823,9 @@
     "slug": "owncast-public",
     "status": "up",
     "uptime": "99.63%",
-    "uptimeDay": "99.16%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.63%",
     "time": 217,
     "timeDay": 137,
@@ -840,8 +836,7 @@
       "2026-04-27": 1138,
       "2026-05-11": 72,
       "2026-09-17": 33,
-      "2026-12-05": 57,
-      "2026-12-27": 12
+      "2026-12-05": 57
     }
   },
   {
@@ -850,11 +845,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/ow.hydev.org.ico",
     "slug": "open-web-ui",
     "status": "up",
-    "uptime": "99.93%",
-    "uptimeDay": "99.17%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.84%",
-    "uptimeYear": "99.93%",
+    "uptime": "99.94%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.94%",
     "time": 255,
     "timeDay": 129,
     "timeWeek": 307,
@@ -865,8 +860,7 @@
       "2026-05-11": 72,
       "2026-09-17": 32,
       "2026-09-28": 21,
-      "2026-12-05": 56,
-      "2026-12-27": 12
+      "2026-12-05": 56
     }
   },
   {
@@ -876,9 +870,9 @@
     "slug": "silly-tavern",
     "status": "up",
     "uptime": "99.63%",
-    "uptimeDay": "99.19%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.84%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
     "uptimeYear": "99.63%",
     "time": 235,
     "timeDay": 131,
@@ -889,8 +883,7 @@
       "2026-04-27": 1138,
       "2026-05-11": 72,
       "2026-09-17": 32,
-      "2026-12-05": 56,
-      "2026-12-27": 12
+      "2026-12-05": 56
     }
   },
   {
@@ -899,11 +892,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/jellyfin.hydev.org.ico",
     "slug": "jellyfin",
     "status": "up",
-    "uptime": "96.62%",
-    "uptimeDay": "99.53%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "96.62%",
+    "uptime": "96.63%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.88%",
+    "uptimeYear": "96.63%",
     "time": 205,
     "timeDay": 168,
     "timeWeek": 160,
@@ -924,8 +917,7 @@
       "2026-07-02": 24,
       "2026-09-17": 30,
       "2026-09-28": 21,
-      "2026-12-05": 51,
-      "2026-12-27": 7
+      "2026-12-05": 51
     }
   },
   {
@@ -934,11 +926,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/immich.hydev.org.ico",
     "slug": "immich",
     "status": "up",
-    "uptime": "86.89%",
-    "uptimeDay": "99.61%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.87%",
-    "uptimeYear": "86.89%",
+    "uptime": "86.90%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "86.90%",
     "time": 1268,
     "timeDay": 6744,
     "timeWeek": 1736,
@@ -983,8 +975,7 @@
       "2026-08-30": 1274,
       "2026-09-17": 30,
       "2026-09-28": 20,
-      "2026-12-05": 49,
-      "2026-12-27": 6
+      "2026-12-05": 49
     }
   },
   {
@@ -994,9 +985,9 @@
     "slug": "web-archive",
     "status": "up",
     "uptime": "98.14%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.88%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.89%",
     "uptimeYear": "98.14%",
     "time": 1936,
     "timeDay": 7127,
@@ -1013,8 +1004,7 @@
       "2026-05-11": 67,
       "2026-05-27": 239,
       "2026-09-17": 29,
-      "2026-12-05": 47,
-      "2026-12-27": 4
+      "2026-12-05": 47
     }
   },
   {
@@ -1024,9 +1014,9 @@
     "slug": "home-assistant",
     "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.88%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.89%",
     "uptimeYear": "99.97%",
     "time": 237,
     "timeDay": 148,
@@ -1035,8 +1025,7 @@
     "timeYear": 237,
     "dailyMinutesDown": {
       "2026-05-11": 67,
-      "2026-12-05": 47,
-      "2026-12-27": 4
+      "2026-12-05": 47
     }
   },
   {
@@ -1065,11 +1054,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/aquadx.hydev.org.ico",
     "slug": "aqua-dx-mirror",
     "status": "down",
-    "uptime": "21.59%",
+    "uptime": "21.57%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "21.59%",
+    "uptimeYear": "21.57%",
     "time": 254,
     "timeDay": 0,
     "timeWeek": 0,
@@ -1079,7 +1068,7 @@
       "2026-04-27": 1138,
       "2026-06-17": 228,
       "2026-06-16": 1293,
-      "2026-12-27": 634,
+      "2026-12-27": 986,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1454,7 +1443,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 513,
-    "timeDay": 183,
+    "timeDay": 191,
     "timeWeek": 244,
     "timeMonth": 252,
     "timeYear": 513,
