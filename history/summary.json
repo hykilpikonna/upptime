@@ -63,19 +63,20 @@
     "url": "https://hydev.org/_github",
     "icon": "https://icons.duckduckgo.com/ip3/hydev.org.ico",
     "slug": "one-among-us-git-hub-webhook",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.83%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.99%",
-    "time": 174,
-    "timeDay": 282,
-    "timeWeek": 172,
-    "timeMonth": 195,
-    "timeYear": 174,
+    "time": 175,
+    "timeDay": 322,
+    "timeWeek": 195,
+    "timeMonth": 200,
+    "timeYear": 175,
     "dailyMinutesDown": {
-      "2026-04-30": 37
+      "2026-04-30": 37,
+      "2026-12-30": 2
     }
   },
   {
@@ -312,7 +313,7 @@
       "2026-08-19": 22,
       "2026-08-21": 17,
       "2026-09-08": 46,
-      "2026-12-30": 317,
+      "2026-12-30": 324,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1070,7 +1071,7 @@
       "2026-04-27": 1138,
       "2026-06-17": 228,
       "2026-06-16": 1293,
-      "2026-12-30": 318,
+      "2026-12-30": 324,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1291,9 +1292,9 @@
     "slug": "tg-blog-demo",
     "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.48%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "100.00%",
     "time": 147,
     "timeDay": 48,
@@ -1301,7 +1302,7 @@
     "timeMonth": 148,
     "timeYear": 147,
     "dailyMinutesDown": {
-      "2026-12-30": 1
+      "2026-12-30": 8
     }
   },
   {
