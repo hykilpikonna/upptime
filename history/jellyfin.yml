@@ -1,7 +1,7 @@
 url: https://jellyfin.hydev.org/health
 status: up
 code: 200
-responseTime: 210
-lastUpdated: 2026-12-31T23:05:53.564Z
+responseTime: 129
+lastUpdated: 2027-01-01T23:06:49.885Z
 startTime: 2026-04-27T06:09:06.562Z
 generator: Upptime <https://github.com/upptime/upptime>
